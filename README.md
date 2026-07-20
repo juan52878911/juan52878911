@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-8b5cf6?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="YOUR_LINKEDIN_URL"><img src="https://www.linkedin.com/in/juan-pablo-bedoya-benavides-2a111a191/"/></a>
   <a href="mailto:YOUR_EMAIL_HERE"><img src="https://img.shields.io/badge/Email-22c55e?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
 
