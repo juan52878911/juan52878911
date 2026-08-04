@@ -3,8 +3,8 @@
 El banner por defecto vive en este repo (`assets/banner.svg`) y GitHub lo renderiza con
 ruta relativa. Eso es lo más liviano: cero procesos, cero latencia, cero mantenimiento.
 
-Sirve desde tu servidor **solo si quieres datos vivos** (uptime real, último commit,
-noticias del Radar, estado del túnel). Aquí está cómo.
+Sirve desde tu servidor **solo si quieres datos vivos** (uptime real, carga del edge,
+último commit, estado del túnel). Aquí está cómo.
 
 ---
 
@@ -150,40 +150,47 @@ vuelve a bajarlo de inmediato en vez de esperar el TTL.
 Sigue siendo un archivo estático servido por Caddy — solo que un timer lo reescribe.
 Cero daemons extra, que es lo que quieres.
 
+**Ojo con el método.** Con una fuente pixel no sirve un `sed` sobre una plantilla: en
+este SVG no hay ningún `<text>` que sustituir, cada letra es un `<use>` colocado en
+coordenadas calculadas. Cambiar el texto significa **volver a generar**.
+
+Por suerte eso es trivial: `gen.py` es Python puro sin dependencias, corre en cualquier
+sitio con Python 3, y tarda milisegundos. Sube `assets/src/` al servidor y llámalo.
+
+Primero, en `gen.py` añade la línea de estado leyendo variables de entorno:
+
+```python
+import os
+estado = os.environ.get('BANNER_STATUS', '')
+if estado:
+    line(estado, 444, 1.5, DIM, .82)
+```
+
 ### `/opt/gh-banner/render.sh`
 
 ```bash
 #!/usr/bin/env bash
 set -euo pipefail
 
-TPL=/opt/gh-banner/banner.tpl.svg
 OUT=/var/www/gh/banner.svg
 
 # --- datos vivos (ajusta a gusto) ---
 UPTIME=$(uptime -p | sed 's/^up //')
-ITEMS=$(curl -fsS --max-time 3 http://10.10.10.2:8080/api/feed?limit=1 \
-        | grep -o '"total":[0-9]*' | cut -d: -f2 || echo "—")
+CARGA=$(cut -d' ' -f1 /proc/loadavg)
 FECHA=$(date -u '+%Y-%m-%d %H:%M UTC')
 
-# --- sustitución en la plantilla ---
-sed -e "s|{{UPTIME}}|${UPTIME}|g" \
-    -e "s|{{ITEMS}}|${ITEMS}|g" \
-    -e "s|{{FECHA}}|${FECHA}|g" \
-    "$TPL" > "${OUT}.tmp"
+# Solo A-Z 0-9 y la puntuación que exista en la fuente 5x7: el generador
+# ignora en silencio cualquier otro carácter.
+export BANNER_STATUS=$(printf 'EDGE UP %s . LOAD %s . %s' \
+    "$UPTIME" "$CARGA" "$FECHA" | tr -cd 'A-Za-z0-9 .:&-')
 
+cd /opt/gh-banner/src
+python3 gen.py "${OUT}.tmp"
 mv "${OUT}.tmp" "$OUT"   # atómico: nadie ve un archivo a medias
 ```
 
-En `banner.tpl.svg` pones marcadores donde quieras el dato:
-
-```xml
-<text class="mono" x="60" y="186" font-size="13" fill="#8b949e">
-  radar: {{ITEMS}} noticias · edge up {{UPTIME}} · {{FECHA}}
-</text>
-```
-
-> ⚠️ Escapa `&amp;` `&lt;` `&gt;` en cualquier valor que venga de una fuente externa —
-> un `&` crudo rompe el XML y el SVG deja de renderizar.
+> ⚠️ El `tr -cd` no es cosmético: un `&` o un `<` crudo rompe el XML y el SVG deja de
+> renderizar por completo. Filtra siempre lo que venga de una fuente externa.
 
 ### Timer de systemd
 
@@ -226,7 +233,7 @@ Con datos vivos baja el `max-age` en Caddy a `60` para esa ruta.
 
 Solo si necesitas parámetros por request (`?theme=dark`, `?repo=x`). Es un proceso más
 corriendo permanentemente para algo que un `sed` cada 15 min ya resuelve. Si aun así lo
-quieres, móntalo en el CT `app-noticias` junto a `awsradar` y proxéalo:
+quieres, móntalo en el CT `app-noticias` y proxéalo:
 
 ```caddyfile
 handle /gh/* {
@@ -249,8 +256,8 @@ Cache-Control: max-age=60
 - **Si tu servidor se cae, el README muestra una imagen rota.** Es el costo real de la
   Opción A/B frente a tener el SVG en el repo. Para un banner puramente decorativo, la
   ruta relativa del repo es estrictamente mejor.
-- **Sirve el banner desde `asccilabs.com`, no desde `radar.`** — así no acoplas tu perfil
-  al uptime de la app.
+- **Sirve el banner desde `asccilabs.com`, no desde un subdominio de una app** — así no
+  acoplas tu perfil al uptime de un proyecto concreto.
 - El banner pesa ~83 KB (420 `<use>` + 53 glifos en `<defs>`). Comprimido con gzip son
   **8.5 KB** (todo son `<use>` repetidos, comprime muy bien) y camo lo cachea: el
   tráfico es despreciable.
