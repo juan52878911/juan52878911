@@ -1,0 +1,553 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" role="img" shape-rendering="crispEdges" aria-label="ASCCI - Juan Pablo Bedoya - Senior Backend and AI Systems Engineer">
+<defs>
+<radialGradient id="phos" cx=".5" cy=".42" r=".62">
+  <stop offset="0%" stop-color="#0e2a14"/>
+  <stop offset="100%" stop-color="#0a0e0a"/>
+</radialGradient>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+  <rect width="4" height="2" fill="#000" fill-opacity=".15"/>
+</pattern>
+<radialGradient id="halo">
+  <stop offset="0%" stop-color="#00cd00" stop-opacity=".30"/>
+  <stop offset="60%" stop-color="#00cd00" stop-opacity=".08"/>
+  <stop offset="100%" stop-color="#00cd00" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".75">
+  <stop offset="55%" stop-color="#000" stop-opacity="0"/>
+  <stop offset="100%" stop-color="#000" stop-opacity=".55"/>
+</radialGradient>
+<clipPath id="scr"><rect width="1000" height="480" rx="10"/></clipPath>
+<style>
+  @keyframes blink { 0%,49% {opacity:1} 50%,100% {opacity:0} }
+  .blink { animation: blink 1.06s steps(1) infinite }
+</style><path id="g0" d="M3 3h5v2h-5zM3 5h2v3h-2z"/><path id="g1" d="M0 3h5v2h-5zM3 5h2v3h-2z"/><path id="g2" d="M3 0h2v3h-2zM3 3h5v2h-5z"/><path id="g3" d="M3 0h2v3h-2zM0 3h5v2h-5z"/><path id="g4" d="M1 0h3v1h-3zM0 1h1v2h-1zM4 1h1v2h-1zM0 3h5v1h-5zM0 4h1v3h-1zM4 4h1v3h-1z"/><path id="g5" d="M1 0h4v1h-4zM0 1h1v2h-1zM1 3h3v1h-3zM4 4h1v2h-1zM0 6h4v1h-4z"/><path id="g6" d="M1 0h3v1h-3zM0 1h1v1h-1zM4 1h1v1h-1zM0 2h1v3h-1zM0 5h1v1h-1zM4 5h1v1h-1zM1 6h3v1h-3z"/><path id="g7" d="M0 0h5v1h-5zM2 1h1v5h-1zM0 6h5v1h-5z"/><path id="g8" d="M1 5h2v2h-2z"/><path id="g9" d="M0 0h1v2h-1zM4 0h1v2h-1zM1 2h1v1h-1zM3 2h1v1h-1zM2 3h1v4h-1z"/><path id="g10" d="M1 0h3v1h-3zM0 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM0 3h1v1h-1zM2 3h1v1h-1zM4 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM0 5h1v1h-1zM1 6h3v1h-3z"/><path id="g11" d="M0 0h1v6h-1zM0 6h5v1h-5z"/><path id="g12" d="M0 0h4v1h-4zM0 1h1v2h-1zM4 1h1v2h-1zM0 3h4v1h-4zM0 4h1v2h-1zM4 4h1v2h-1zM0 6h4v1h-4z"/><path id="g13" d="M1 1h2v2h-2zM1 4h2v2h-2z"/><path id="g14" d="M1 2h2v1h-2zM4 2h1v1h-1zM0 3h1v1h-1zM3 3h1v1h-1z"/><path id="g15" d="M2 0h1v1h-1zM1 1h4v1h-4zM0 2h1v1h-1zM2 2h1v1h-1zM1 3h3v1h-3zM2 4h1v1h-1zM4 4h1v1h-1zM0 5h4v1h-4zM2 6h1v1h-1z"/><path id="g16" d="M4 0h1v2h-1zM3 2h1v1h-1zM2 3h1v1h-1zM1 4h1v1h-1zM0 5h1v2h-1z"/><path id="g17" d="M0 0h4v1h-4zM0 1h1v2h-1zM4 1h1v2h-1zM0 3h4v1h-4zM0 4h1v1h-1zM2 4h1v1h-1zM0 5h1v1h-1zM3 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1z"/><path id="g18" d="M0 0h5v1h-5zM0 1h1v2h-1zM0 3h4v1h-4zM0 4h1v2h-1zM0 6h5v1h-5z"/><path id="g19" d="M0 0h1v1h-1zM4 0h1v1h-1zM0 1h2v1h-2zM4 1h1v1h-1zM0 2h1v2h-1zM2 2h1v2h-1zM4 2h1v2h-1zM0 4h1v1h-1zM3 4h2v1h-2zM0 5h1v2h-1zM4 5h1v2h-1z"/><path id="g20" d="M0 0h4v1h-4zM0 1h1v5h-1zM4 1h1v5h-1zM0 6h4v1h-4z"/><path id="g21" d="M0 3h5v1h-5z"/><path id="g22" d="M0 0h1v1h-1zM4 0h1v1h-1zM0 1h2v1h-2zM3 1h2v1h-2zM0 2h1v2h-1zM2 2h1v2h-1zM4 2h1v2h-1zM0 4h1v3h-1zM4 4h1v3h-1z"/><clipPath id="clipPrompt"><rect x="40" y="42" width="0" height="18"><animate attributeName="width" values="0;346;346;0;0" keyTimes="0;.10;.93;.97;1" dur="12s" repeatCount="indefinite"/></rect></clipPath><path id="g23" d="M3 0h2v1h-2zM0 1h1v1h-1zM2 1h4v1h-4zM7 1h1v1h-1zM1 2h6v1h-6zM0 3h3v2h-3zM5 3h3v2h-3zM1 5h6v1h-6zM0 6h1v1h-1zM2 6h4v1h-4zM7 6h1v1h-1zM3 7h2v1h-2z"/><path id="g24" d="M0 0h8v8h-8z"/><path id="g25" d="M0 0h2v1h-2zM3 0h3v1h-3zM7 0h1v1h-1zM0 1h8v1h-8zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h2v1h-2zM0 3h8v1h-8zM0 4h2v1h-2zM3 4h3v1h-3zM7 4h1v1h-1zM0 5h8v1h-8zM0 6h1v1h-1zM2 6h3v1h-3zM6 6h2v1h-2zM0 7h8v1h-8z"/><path id="g26" d="M0 0h1v1h-1zM2 0h1v1h-1zM4 0h1v1h-1zM6 0h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM5 1h1v1h-1zM7 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM1 3h1v1h-1zM3 3h1v1h-1zM5 3h1v1h-1zM7 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM1 5h1v1h-1zM3 5h1v1h-1zM5 5h1v1h-1zM7 5h1v1h-1zM0 6h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM1 7h1v1h-1zM3 7h1v1h-1zM5 7h1v1h-1zM7 7h1v1h-1z"/><path id="g27" d="M2 1h3v1h-3zM1 2h1v3h-1zM5 2h1v3h-1zM2 5h3v1h-3z"/><path id="g28" d="M2 1h3v1h-3zM1 2h5v3h-5zM2 5h3v1h-3z"/><path id="g29" d="M3 0h1v1h-1zM2 1h3v1h-3zM3 2h1v1h-1zM1 3h2v1h-2zM4 3h2v1h-2zM0 4h7v1h-7zM1 5h2v1h-2zM4 5h2v1h-2zM3 6h1v1h-1z"/><path id="g30" d="M2 0h5v1h-5zM2 1h1v1h-1zM6 1h1v1h-1zM2 2h5v1h-5zM2 3h1v2h-1zM0 5h3v2h-3z"/><path id="g31" d="M1 1h2v1h-2zM5 1h2v1h-2zM0 2h8v2h-8zM1 4h6v1h-6zM2 5h4v1h-4zM3 6h2v1h-2z"/><path id="g32" d="M3 0h1v1h-1zM2 1h3v1h-3zM1 2h5v1h-5zM0 3h7v1h-7zM1 4h5v1h-5zM3 5h1v1h-1zM2 6h3v1h-3z"/><path id="g33" d="M3 0h1v1h-1zM2 1h3v1h-3zM1 2h5v1h-5zM1 4h5v1h-5zM2 5h3v1h-3zM3 6h1v1h-1z"/><path id="g34" d="M0 0h1v1h-1zM2 0h1v1h-1zM4 0h1v1h-1zM6 0h1v1h-1zM2 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1z"/><path id="g35" d="M3 0h1v1h-1zM2 1h3v1h-3zM1 2h5v1h-5zM0 3h7v1h-7zM1 4h5v1h-5zM2 5h3v1h-3zM3 6h1v1h-1z"/><clipPath id="cl37"><rect x="346.5" y="270" width="0" height="25"><animate attributeName="width" values="0;0;307;307;0;0" keyTimes="0;0.50;0.56;0.93;0.97;1" dur="12s" repeatCount="indefinite"/></rect></clipPath><path id="g36" d="M4 0h1v4h-1zM0 4h1v2h-1zM4 4h1v2h-1zM1 6h3v1h-3z"/><path id="g37" d="M0 0h1v6h-1zM4 0h1v6h-1zM1 6h3v1h-3z"/><path id="g38" d="M0 0h4v1h-4zM0 1h1v2h-1zM4 1h1v2h-1zM0 3h4v1h-4zM0 4h1v3h-1z"/><path id="g39" d="M1 0h3v1h-3zM0 1h1v5h-1zM4 1h1v5h-1zM1 6h3v1h-3z"/><clipPath id="cl42"><rect x="283.0" y="304" width="0" height="18"><animate attributeName="width" values="0;0;434;434;0;0" keyTimes="0;0.56;0.62;0.93;0.97;1" dur="12s" repeatCount="indefinite"/></rect></clipPath><path id="g40" d="M0 0h1v1h-1zM4 0h1v1h-1zM0 1h1v1h-1zM3 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM0 3h2v1h-2zM0 4h1v1h-1zM2 4h1v1h-1zM0 5h1v1h-1zM3 5h1v1h-1zM0 6h1v1h-1zM4 6h1v1h-1z"/><path id="g41" d="M1 0h2v1h-2zM0 1h1v1h-1zM3 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM1 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM3 5h1v1h-1zM1 6h2v1h-2zM4 6h1v1h-1z"/><path id="g42" d="M0 0h5v1h-5zM2 1h1v6h-1z"/><path id="g43" d="M1 0h3v1h-3zM0 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM0 4h1v2h-1zM4 4h1v2h-1zM1 6h3v1h-3z"/><path id="g44" d="M1 0h6v1h-6zM0 1h1v1h-1zM7 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM5 2h1v1h-1zM7 2h1v1h-1zM0 3h1v1h-1zM7 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM5 4h1v1h-1zM7 4h1v1h-1zM0 5h1v1h-1zM3 5h2v1h-2zM7 5h1v1h-1zM0 6h1v1h-1zM7 6h1v1h-1zM1 7h6v1h-6z"/><path id="g45" d="M0 0h2v1h-2zM0 1h4v1h-4zM0 2h6v1h-6zM0 3h7v1h-7zM0 4h6v1h-6zM0 5h4v1h-4zM0 6h2v1h-2z"/><clipPath id="cl49"><rect x="223.0" y="376" width="0" height="18"><animate attributeName="width" values="0;0;554;554;0;0" keyTimes="0;0.74;0.80;0.93;0.97;1" dur="12s" repeatCount="indefinite"/></rect></clipPath><path id="g46" d="M0 0h1v5h-1zM4 0h1v5h-1zM1 5h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1z"/><path id="g47" d="M0 0h1v3h-1zM4 0h1v3h-1zM0 3h5v1h-5zM0 4h1v3h-1zM4 4h1v3h-1z"/><path id="g48" d="M0 0h1v2h-1zM4 0h1v2h-1zM1 2h1v1h-1zM3 2h1v1h-1zM2 3h1v1h-1zM1 4h1v1h-1zM3 4h1v1h-1zM0 5h1v2h-1zM4 5h1v2h-1z"/><path id="g49" d="M0 0h5v1h-5zM3 1h1v1h-1zM2 2h1v1h-1zM3 3h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM4 5h1v1h-1zM1 6h3v1h-3z"/><path id="g50" d="M1 0h3v1h-3zM0 1h1v3h-1zM4 1h1v3h-1zM0 4h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM0 5h1v1h-1zM3 5h1v1h-1zM1 6h2v1h-2zM4 6h1v1h-1z"/><clipPath id="cl55"><rect x="313.0" y="410" width="0" height="18"><animate attributeName="width" values="0;0;374;374;0;0" keyTimes="0;0.80;0.86;0.93;0.97;1" dur="12s" repeatCount="indefinite"/></rect></clipPath><path id="g51" d="M0 0h1v3h-1zM4 0h1v3h-1zM0 3h1v2h-1zM2 3h1v2h-1zM4 3h1v2h-1zM0 5h2v1h-2zM3 5h2v1h-2zM0 6h1v1h-1zM4 6h1v1h-1z"/><path id="g52" d="M0 4h8v4h-8z"/></defs>
+<g clip-path="url(#scr)">
+<rect width="1000" height="480" fill="url(#phos)"/>
+<ellipse cx="500.0" cy="162" rx="440" ry="150" fill="url(#halo)" opacity=".8"><animate attributeName="opacity" values=".5;1;.5" dur="5s" repeatCount="indefinite"/></ellipse>
+<g fill="#2d5a2d" opacity=".9">
+<rect x="20" y="12.5" width="960" height="3.0"/>
+<rect x="20" y="464.5" width="960" height="3.0"/>
+<rect x="12.5" y="20" width="3.0" height="440"/>
+<rect x="984.5" y="20" width="3.0" height="440"/>
+<use href="#g0" transform="translate(8 8) scale(1.5)"/>
+<use href="#g1" transform="translate(980 8) scale(1.5)"/>
+<use href="#g2" transform="translate(8 460) scale(1.5)"/>
+<use href="#g3" transform="translate(980 460) scale(1.5)"/>
+</g>
+<rect x="42" y="8" width="122" height="14" fill="#0a0e0a"/>
+<g fill="#23d18b"><use href="#g4" transform="translate(50 9) scale(2)"/><use href="#g5" transform="translate(62 9) scale(2)"/><use href="#g6" transform="translate(74 9) scale(2)"/><use href="#g6" transform="translate(86 9) scale(2)"/><use href="#g7" transform="translate(98 9) scale(2)"/><use href="#g8" transform="translate(110 9) scale(2)"/><use href="#g5" transform="translate(122 9) scale(2)"/><use href="#g9" transform="translate(134 9) scale(2)"/><use href="#g5" transform="translate(146 9) scale(2)"/></g>
+<g clip-path="url(#clipPrompt)">
+<g fill="#23d18b"><use href="#g4" transform="translate(40 44) scale(2)"/><use href="#g5" transform="translate(52 44) scale(2)"/><use href="#g6" transform="translate(64 44) scale(2)"/><use href="#g6" transform="translate(76 44) scale(2)"/><use href="#g7" transform="translate(88 44) scale(2)"/><use href="#g10" transform="translate(100 44) scale(2)"/><use href="#g11" transform="translate(112 44) scale(2)"/><use href="#g4" transform="translate(124 44) scale(2)"/><use href="#g12" transform="translate(136 44) scale(2)"/><use href="#g5" transform="translate(148 44) scale(2)"/></g>
+<g fill="#54665a"><use href="#g13" transform="translate(160 44) scale(2)"/></g>
+<g fill="#00cdcd"><use href="#g14" transform="translate(172 44) scale(2)"/></g>
+<g fill="#54665a"><use href="#g15" transform="translate(184 44) scale(2)"/><use href="#g8" transform="translate(208 44) scale(2)"/><use href="#g16" transform="translate(220 44) scale(2)"/><use href="#g17" transform="translate(232 44) scale(2)"/><use href="#g18" transform="translate(244 44) scale(2)"/><use href="#g19" transform="translate(256 44) scale(2)"/><use href="#g20" transform="translate(268 44) scale(2)"/><use href="#g18" transform="translate(280 44) scale(2)"/><use href="#g17" transform="translate(292 44) scale(2)"/><use href="#g21" transform="translate(316 44) scale(2)"/><use href="#g21" transform="translate(328 44) scale(2)"/><use href="#g19" transform="translate(340 44) scale(2)"/><use href="#g4" transform="translate(352 44) scale(2)"/><use href="#g22" transform="translate(364 44) scale(2)"/><use href="#g18" transform="translate(376 44) scale(2)"/></g>
+</g>
+<g fill="#23d18b"><rect x="0" y="44" width="10" height="14" class="blink"><animate attributeName="x" values="40;390;390;40;40" keyTimes="0;.10;.93;.97;1" dur="12s" repeatCount="indefinite"/></rect></g>
+<g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.120;0.140;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(26.7 21.4)"><animateTransform attributeName="transform" type="translate" values="26.7,21.4;26.7,21.4;0,0;0,0" keyTimes="0;0.120;0.250;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g23" transform="translate(536.0 100.0) scale(3.0)" fill="#00cd00"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.220;0.260;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(536.0 100.0) scale(3.0)" fill="#21d18e"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.220;0.260;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.124;0.144;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(226.7 91.5)"><animateTransform attributeName="transform" type="translate" values="226.7,91.5;226.7,91.5;0,0;0,0" keyTimes="0;0.124;0.254;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g25" transform="translate(680.0 196.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.224;0.264;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(680.0 196.0) scale(3.0)" fill="#11cfae"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.224;0.264;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.127;0.147;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(435.5 -180.2)"><animateTransform attributeName="transform" type="translate" values="435.5,-180.2;435.5,-180.2;0,0;0,0" keyTimes="0;0.127;0.257;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g26" transform="translate(248.0 220.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.227;0.267;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(248.0 220.0) scale(3.0)" fill="#09ce24"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.227;0.267;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.131;0.151;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(38.9 71.7)"><animateTransform attributeName="transform" type="translate" values="38.9,71.7;38.9,71.7;0,0;0,0" keyTimes="0;0.131;0.261;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g27" transform="translate(776.0 124.0) scale(3.0)" fill="#bc3fbc"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.231;0.271;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(776.0 124.0) scale(3.0)" fill="#06cec3"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.231;0.271;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.134;0.154;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(274.5 67.9)"><animateTransform attributeName="transform" type="translate" values="274.5,67.9;274.5,67.9;0,0;0,0" keyTimes="0;0.134;0.264;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g28" transform="translate(608.0 220.0) scale(3.0)" fill="#00cd00"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.234;0.274;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(608.0 220.0) scale(3.0)" fill="#19d09e"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.234;0.274;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.138;0.158;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(192.1 189.1)"><animateTransform attributeName="transform" type="translate" values="192.1,189.1;192.1,189.1;0,0;0,0" keyTimes="0;0.138;0.268;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g29" transform="translate(344.0 220.0) scale(3.0)" fill="#00cdcd"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.238;0.278;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(344.0 220.0) scale(3.0)" fill="#12cf48"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.238;0.278;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.141;0.161;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(294.4 -113.3)"><animateTransform attributeName="transform" type="translate" values="294.4,-113.3;294.4,-113.3;0,0;0,0" keyTimes="0;0.141;0.271;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g26" transform="translate(248.0 148.0) scale(3.0)" fill="#00cdcd"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.241;0.281;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(248.0 148.0) scale(3.0)" fill="#09ce24"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.241;0.281;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.145;0.165;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(347.4 31.8)"><animateTransform attributeName="transform" type="translate" values="347.4,31.8;347.4,31.8;0,0;0,0" keyTimes="0;0.145;0.275;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g30" transform="translate(656.0 76.0) scale(3.0)" fill="#00cdcd"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.245;0.285;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(656.0 76.0) scale(3.0)" fill="#13cfa8"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.245;0.285;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.148;0.168;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(97.9 162.5)"><animateTransform attributeName="transform" type="translate" values="97.9,162.5;97.9,162.5;0,0;0,0" keyTimes="0;0.148;0.278;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g31" transform="translate(176.0 148.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.248;0.288;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(176.0 148.0) scale(3.0)" fill="#02cd09"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.248;0.288;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.152;0.172;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-195.5 198.5)"><animateTransform attributeName="transform" type="translate" values="-195.5,198.5;-195.5,198.5;0,0;0,0" keyTimes="0;0.152;0.282;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g31" transform="translate(296.0 124.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.252;0.292;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(296.0 124.0) scale(3.0)" fill="#0ecf36"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.252;0.292;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.155;0.175;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-140.5 -162.6)"><animateTransform attributeName="transform" type="translate" values="-140.5,-162.6;-140.5,-162.6;0,0;0,0" keyTimes="0;0.155;0.285;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g27" transform="translate(320.0 220.0) scale(3.0)" fill="#bc3fbc"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.255;0.295;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(320.0 220.0) scale(3.0)" fill="#10cf3f"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.255;0.295;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.159;0.179;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-217.4 -104.5)"><animateTransform attributeName="transform" type="translate" values="-217.4,-104.5;-217.4,-104.5;0,0;0,0" keyTimes="0;0.159;0.289;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g29" transform="translate(320.0 76.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.259;0.299;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(320.0 76.0) scale(3.0)" fill="#10cf3f"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.259;0.299;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.162;0.182;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-99.5 -18.2)"><animateTransform attributeName="transform" type="translate" values="-99.5,-18.2;-99.5,-18.2;0,0;0,0" keyTimes="0;0.162;0.292;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g28" transform="translate(152.0 124.0) scale(3.0)" fill="#23d18b"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.262;0.302;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(152.0 124.0) scale(3.0)" fill="#00cd00"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.262;0.302;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.166;0.186;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-256.3 206.5)"><animateTransform attributeName="transform" type="translate" values="-256.3,206.5;-256.3,206.5;0,0;0,0" keyTimes="0;0.166;0.296;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g27" transform="translate(800.0 76.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.266;0.306;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(800.0 76.0) scale(3.0)" fill="#03cdc8"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.266;0.306;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.169;0.189;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(114.4 130.8)"><animateTransform attributeName="transform" type="translate" values="114.4,130.8;114.4,130.8;0,0;0,0" keyTimes="0;0.169;0.299;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g25" transform="translate(440.0 100.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.269;0.309;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(440.0 100.0) scale(3.0)" fill="#1bd06c"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.269;0.309;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.173;0.193;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(399.6 97.2)"><animateTransform attributeName="transform" type="translate" values="399.6,97.2;399.6,97.2;0,0;0,0" keyTimes="0;0.173;0.303;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g25" transform="translate(320.0 148.0) scale(3.0)" fill="#00cdcd"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.273;0.313;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(320.0 148.0) scale(3.0)" fill="#10cf3f"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.273;0.313;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.176;0.196;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-423.8 26.0)"><animateTransform attributeName="transform" type="translate" values="-423.8,26.0;-423.8,26.0;0,0;0,0" keyTimes="0;0.176;0.306;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g32" transform="translate(440.0 196.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.276;0.316;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(440.0 196.0) scale(3.0)" fill="#1bd06c"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.276;0.316;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.180;0.200;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-177.6 187.2)"><animateTransform attributeName="transform" type="translate" values="-177.6,187.2;-177.6,187.2;0,0;0,0" keyTimes="0;0.180;0.310;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g26" transform="translate(152.0 196.0) scale(3.0)" fill="#00cdcd"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.280;0.320;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(152.0 196.0) scale(3.0)" fill="#00cd00"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.280;0.320;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.183;0.203;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(258.3 159.6)"><animateTransform attributeName="transform" type="translate" values="258.3,159.6;258.3,159.6;0,0;0,0" keyTimes="0;0.183;0.313;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g32" transform="translate(584.0 124.0) scale(3.0)" fill="#00cdcd"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.283;0.323;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(584.0 124.0) scale(3.0)" fill="#1cd099"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.283;0.323;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.187;0.207;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(360.5 42.1)"><animateTransform attributeName="transform" type="translate" values="360.5,42.1;360.5,42.1;0,0;0,0" keyTimes="0;0.187;0.317;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g23" transform="translate(200.0 148.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.287;0.327;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(200.0 148.0) scale(3.0)" fill="#05ce12"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.287;0.327;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.190;0.210;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-327.5 138.1)"><animateTransform attributeName="transform" type="translate" values="-327.5,138.1;-327.5,138.1;0,0;0,0" keyTimes="0;0.190;0.320;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g33" transform="translate(152.0 100.0) scale(3.0)" fill="#23d18b"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.290;0.330;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(152.0 100.0) scale(3.0)" fill="#00cd00"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.290;0.330;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.194;0.214;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-105.4 93.3)"><animateTransform attributeName="transform" type="translate" values="-105.4,93.3;-105.4,93.3;0,0;0,0" keyTimes="0;0.194;0.324;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g34" transform="translate(776.0 100.0) scale(3.0)" fill="#00cd00"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.294;0.334;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(776.0 100.0) scale(3.0)" fill="#06cec3"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.294;0.334;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.197;0.217;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-144.9 146.5)"><animateTransform attributeName="transform" type="translate" values="-144.9,146.5;-144.9,146.5;0,0;0,0" keyTimes="0;0.197;0.327;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g28" transform="translate(248.0 124.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.297;0.337;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(248.0 124.0) scale(3.0)" fill="#09ce24"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.297;0.337;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.201;0.221;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(25.0 47.7)"><animateTransform attributeName="transform" type="translate" values="25.0,47.7;25.0,47.7;0,0;0,0" keyTimes="0;0.201;0.331;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g30" transform="translate(776.0 172.0) scale(3.0)" fill="#23d18b"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.301;0.341;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(776.0 172.0) scale(3.0)" fill="#06cec3"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.301;0.341;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.204;0.224;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-425.8 187.3)"><animateTransform attributeName="transform" type="translate" values="-425.8,187.3;-425.8,187.3;0,0;0,0" keyTimes="0;0.204;0.334;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g25" transform="translate(176.0 76.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.304;0.344;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(176.0 76.0) scale(3.0)" fill="#02cd09"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.304;0.344;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.208;0.228;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-280.1 -12.3)"><animateTransform attributeName="transform" type="translate" values="-280.1,-12.3;-280.1,-12.3;0,0;0,0" keyTimes="0;0.208;0.338;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g23" transform="translate(776.0 220.0) scale(3.0)" fill="#23d18b"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.308;0.348;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(776.0 220.0) scale(3.0)" fill="#06cec3"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.308;0.348;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.211;0.231;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-182.8 6.7)"><animateTransform attributeName="transform" type="translate" values="-182.8,6.7;-182.8,6.7;0,0;0,0" keyTimes="0;0.211;0.341;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g33" transform="translate(776.0 148.0) scale(3.0)" fill="#23d18b"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.311;0.351;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(776.0 148.0) scale(3.0)" fill="#06cec3"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.311;0.351;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.215;0.235;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-132.8 -58.6)"><animateTransform attributeName="transform" type="translate" values="-132.8,-58.6;-132.8,-58.6;0,0;0,0" keyTimes="0;0.215;0.345;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g28" transform="translate(728.0 220.0) scale(3.0)" fill="#bc3fbc"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.315;0.355;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(728.0 220.0) scale(3.0)" fill="#0bceb8"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.315;0.355;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.218;0.238;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(431.7 82.3)"><animateTransform attributeName="transform" type="translate" values="431.7,82.3;431.7,82.3;0,0;0,0" keyTimes="0;0.218;0.348;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g23" transform="translate(392.0 196.0) scale(3.0)" fill="#23d18b"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.318;0.358;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(392.0 196.0) scale(3.0)" fill="#17d05a"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.318;0.358;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.222;0.242;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(5.4 46.4)"><animateTransform attributeName="transform" type="translate" values="5.4,46.4;5.4,46.4;0,0;0,0" keyTimes="0;0.222;0.352;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g23" transform="translate(752.0 76.0) scale(3.0)" fill="#00cd00"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.322;0.362;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(752.0 76.0) scale(3.0)" fill="#08cebd"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.322;0.362;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.225;0.245;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(129.8 8.5)"><animateTransform attributeName="transform" type="translate" values="129.8,8.5;129.8,8.5;0,0;0,0" keyTimes="0;0.225;0.355;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g31" transform="translate(824.0 76.0) scale(3.0)" fill="#23d18b"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.325;0.365;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(824.0 76.0) scale(3.0)" fill="#00cdcd"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.325;0.365;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.229;0.249;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-323.7 201.1)"><animateTransform attributeName="transform" type="translate" values="-323.7,201.1;-323.7,201.1;0,0;0,0" keyTimes="0;0.229;0.359;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g23" transform="translate(488.0 76.0) scale(3.0)" fill="#bc3fbc"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.329;0.369;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(488.0 76.0) scale(3.0)" fill="#20d17e"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.329;0.369;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.232;0.252;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-10.2 -7.0)"><animateTransform attributeName="transform" type="translate" values="-10.2,-7.0;-10.2,-7.0;0,0;0,0" keyTimes="0;0.232;0.362;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g33" transform="translate(224.0 76.0) scale(3.0)" fill="#00cd00"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.332;0.372;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(224.0 76.0) scale(3.0)" fill="#07ce1b"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.332;0.372;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.236;0.256;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-298.7 -112.9)"><animateTransform attributeName="transform" type="translate" values="-298.7,-112.9;-298.7,-112.9;0,0;0,0" keyTimes="0;0.236;0.366;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g32" transform="translate(464.0 76.0) scale(3.0)" fill="#23d18b"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.336;0.376;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(464.0 76.0) scale(3.0)" fill="#1ed075"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.336;0.376;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.239;0.259;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(136.0 94.3)"><animateTransform attributeName="transform" type="translate" values="136.0,94.3;136.0,94.3;0,0;0,0" keyTimes="0;0.239;0.369;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g34" transform="translate(656.0 220.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.339;0.379;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(656.0 220.0) scale(3.0)" fill="#13cfa8"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.339;0.379;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.243;0.263;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(195.6 -27.6)"><animateTransform attributeName="transform" type="translate" values="195.6,-27.6;195.6,-27.6;0,0;0,0" keyTimes="0;0.243;0.373;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g28" transform="translate(512.0 76.0) scale(3.0)" fill="#00cdcd"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.343;0.383;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(512.0 76.0) scale(3.0)" fill="#22d187"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.343;0.383;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.246;0.266;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-436.9 -19.5)"><animateTransform attributeName="transform" type="translate" values="-436.9,-19.5;-436.9,-19.5;0,0;0,0" keyTimes="0;0.246;0.376;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g23" transform="translate(152.0 172.0) scale(3.0)" fill="#00cd00"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.346;0.386;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(152.0 172.0) scale(3.0)" fill="#00cd00"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.346;0.386;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.250;0.270;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(262.2 -157.5)"><animateTransform attributeName="transform" type="translate" values="262.2,-157.5;262.2,-157.5;0,0;0,0" keyTimes="0;0.250;0.380;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g31" transform="translate(152.0 220.0) scale(3.0)" fill="#00cdcd"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.350;0.390;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(152.0 220.0) scale(3.0)" fill="#00cd00"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.350;0.390;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.254;0.274;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(119.8 153.6)"><animateTransform attributeName="transform" type="translate" values="119.8,153.6;119.8,153.6;0,0;0,0" keyTimes="0;0.254;0.384;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g29" transform="translate(464.0 220.0) scale(3.0)" fill="#23d18b"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.354;0.394;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(464.0 220.0) scale(3.0)" fill="#1ed075"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.354;0.394;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.257;0.277;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-362.0 -126.2)"><animateTransform attributeName="transform" type="translate" values="-362.0,-126.2;-362.0,-126.2;0,0;0,0" keyTimes="0;0.257;0.387;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g23" transform="translate(512.0 220.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.357;0.397;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(512.0 220.0) scale(3.0)" fill="#22d187"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.357;0.397;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.261;0.281;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(71.3 -91.8)"><animateTransform attributeName="transform" type="translate" values="71.3,-91.8;71.3,-91.8;0,0;0,0" keyTimes="0;0.261;0.391;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g31" transform="translate(368.0 76.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.361;0.401;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(368.0 76.0) scale(3.0)" fill="#14cf51"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.361;0.401;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.264;0.284;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-250.8 125.2)"><animateTransform attributeName="transform" type="translate" values="-250.8,125.2;-250.8,125.2;0,0;0,0" keyTimes="0;0.264;0.394;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g27" transform="translate(224.0 148.0) scale(3.0)" fill="#bc3fbc"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.364;0.404;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(224.0 148.0) scale(3.0)" fill="#07ce1b"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.364;0.404;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.268;0.288;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-35.3 107.8)"><animateTransform attributeName="transform" type="translate" values="-35.3,107.8;-35.3,107.8;0,0;0,0" keyTimes="0;0.268;0.398;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g35" transform="translate(248.0 196.0) scale(3.0)" fill="#00cd00"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.368;0.408;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(248.0 196.0) scale(3.0)" fill="#09ce24"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.368;0.408;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.271;0.291;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-397.8 69.8)"><animateTransform attributeName="transform" type="translate" values="-397.8,69.8;-397.8,69.8;0,0;0,0" keyTimes="0;0.271;0.401;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g29" transform="translate(296.0 220.0) scale(3.0)" fill="#00cdcd"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.371;0.411;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(296.0 220.0) scale(3.0)" fill="#0ecf36"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.371;0.411;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.275;0.295;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-208.8 -38.5)"><animateTransform attributeName="transform" type="translate" values="-208.8,-38.5;-208.8,-38.5;0,0;0,0" keyTimes="0;0.275;0.405;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g31" transform="translate(152.0 148.0) scale(3.0)" fill="#23d18b"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.375;0.415;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(152.0 148.0) scale(3.0)" fill="#00cd00"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.375;0.415;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.278;0.298;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-405.5 30.1)"><animateTransform attributeName="transform" type="translate" values="-405.5,30.1;-405.5,30.1;0,0;0,0" keyTimes="0;0.278;0.408;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g35" transform="translate(440.0 124.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.378;0.418;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(440.0 124.0) scale(3.0)" fill="#1bd06c"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.378;0.418;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.282;0.302;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(421.8 18.8)"><animateTransform attributeName="transform" type="translate" values="421.8,18.8;421.8,18.8;0,0;0,0" keyTimes="0;0.282;0.412;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g28" transform="translate(584.0 172.0) scale(3.0)" fill="#23d18b"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.382;0.422;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(584.0 172.0) scale(3.0)" fill="#1cd099"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.382;0.422;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.285;0.305;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(174.4 -187.2)"><animateTransform attributeName="transform" type="translate" values="174.4,-187.2;174.4,-187.2;0,0;0,0" keyTimes="0;0.285;0.415;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g30" transform="translate(200.0 76.0) scale(3.0)" fill="#00cdcd"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.385;0.425;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(200.0 76.0) scale(3.0)" fill="#05ce12"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.385;0.425;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.289;0.309;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-12.7 -174.5)"><animateTransform attributeName="transform" type="translate" values="-12.7,-174.5;-12.7,-174.5;0,0;0,0" keyTimes="0;0.289;0.419;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g23" transform="translate(584.0 196.0) scale(3.0)" fill="#00cdcd"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.389;0.429;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(584.0 196.0) scale(3.0)" fill="#1cd099"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.389;0.429;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.292;0.312;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-448.1 51.1)"><animateTransform attributeName="transform" type="translate" values="-448.1,51.1;-448.1,51.1;0,0;0,0" keyTimes="0;0.292;0.422;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g35" transform="translate(344.0 76.0) scale(3.0)" fill="#00cd00"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.392;0.432;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(344.0 76.0) scale(3.0)" fill="#12cf48"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.392;0.432;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.296;0.316;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(294.6 -40.4)"><animateTransform attributeName="transform" type="translate" values="294.6,-40.4;294.6,-40.4;0,0;0,0" keyTimes="0;0.296;0.426;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g30" transform="translate(632.0 76.0) scale(3.0)" fill="#bc3fbc"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.396;0.436;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(632.0 76.0) scale(3.0)" fill="#16d0a3"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.396;0.436;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.299;0.319;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-72.0 -0.7)"><animateTransform attributeName="transform" type="translate" values="-72.0,-0.7;-72.0,-0.7;0,0;0,0" keyTimes="0;0.299;0.429;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g31" transform="translate(776.0 76.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.399;0.439;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(776.0 76.0) scale(3.0)" fill="#06cec3"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.399;0.439;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.303;0.323;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(430.1 151.4)"><animateTransform attributeName="transform" type="translate" values="430.1,151.4;430.1,151.4;0,0;0,0" keyTimes="0;0.303;0.433;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g32" transform="translate(728.0 76.0) scale(3.0)" fill="#00cd00"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.403;0.443;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(728.0 76.0) scale(3.0)" fill="#0bceb8"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.403;0.443;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.306;0.326;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-68.9 -154.7)"><animateTransform attributeName="transform" type="translate" values="-68.9,-154.7;-68.9,-154.7;0,0;0,0" keyTimes="0;0.306;0.436;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g26" transform="translate(296.0 100.0) scale(3.0)" fill="#bc3fbc"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.406;0.446;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(296.0 100.0) scale(3.0)" fill="#0ecf36"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.406;0.446;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.310;0.330;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(261.7 -126.8)"><animateTransform attributeName="transform" type="translate" values="261.7,-126.8;261.7,-126.8;0,0;0,0" keyTimes="0;0.310;0.440;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g32" transform="translate(752.0 220.0) scale(3.0)" fill="#bc3fbc"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.410;0.450;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(752.0 220.0) scale(3.0)" fill="#08cebd"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.410;0.450;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.313;0.333;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(312.7 192.7)"><animateTransform attributeName="transform" type="translate" values="312.7,192.7;312.7,192.7;0,0;0,0" keyTimes="0;0.313;0.443;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g26" transform="translate(488.0 220.0) scale(3.0)" fill="#23d18b"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.413;0.453;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(488.0 220.0) scale(3.0)" fill="#20d17e"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.413;0.453;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.317;0.337;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-58.1 -19.9)"><animateTransform attributeName="transform" type="translate" values="-58.1,-19.9;-58.1,-19.9;0,0;0,0" keyTimes="0;0.317;0.447;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g26" transform="translate(368.0 220.0) scale(3.0)" fill="#bc3fbc"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.417;0.457;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(368.0 220.0) scale(3.0)" fill="#14cf51"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.417;0.457;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.320;0.340;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(235.9 -148.3)"><animateTransform attributeName="transform" type="translate" values="235.9,-148.3;235.9,-148.3;0,0;0,0" keyTimes="0;0.320;0.450;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g23" transform="translate(248.0 100.0) scale(3.0)" fill="#00cdcd"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.420;0.460;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(248.0 100.0) scale(3.0)" fill="#09ce24"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.420;0.460;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.324;0.344;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-201.0 208.7)"><animateTransform attributeName="transform" type="translate" values="-201.0,208.7;-201.0,208.7;0,0;0,0" keyTimes="0;0.324;0.454;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g34" transform="translate(632.0 220.0) scale(3.0)" fill="#00cdcd"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.424;0.464;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(632.0 220.0) scale(3.0)" fill="#16d0a3"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.424;0.464;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.327;0.347;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(301.1 -59.7)"><animateTransform attributeName="transform" type="translate" values="301.1,-59.7;301.1,-59.7;0,0;0,0" keyTimes="0;0.327;0.457;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g27" transform="translate(344.0 148.0) scale(3.0)" fill="#bc3fbc"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.427;0.467;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(344.0 148.0) scale(3.0)" fill="#12cf48"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.427;0.467;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.331;0.351;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(84.1 175.4)"><animateTransform attributeName="transform" type="translate" values="84.1,175.4;84.1,175.4;0,0;0,0" keyTimes="0;0.331;0.461;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g32" transform="translate(440.0 172.0) scale(3.0)" fill="#00cd00"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.431;0.471;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(440.0 172.0) scale(3.0)" fill="#1bd06c"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.431;0.471;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.334;0.354;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(364.1 -179.1)"><animateTransform attributeName="transform" type="translate" values="364.1,-179.1;364.1,-179.1;0,0;0,0" keyTimes="0;0.334;0.464;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g31" transform="translate(584.0 148.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.434;0.474;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(584.0 148.0) scale(3.0)" fill="#1cd099"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.434;0.474;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.338;0.358;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(174.2 -30.7)"><animateTransform attributeName="transform" type="translate" values="174.2,-30.7;174.2,-30.7;0,0;0,0" keyTimes="0;0.338;0.468;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g31" transform="translate(392.0 172.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.438;0.478;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(392.0 172.0) scale(3.0)" fill="#17d05a"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.438;0.478;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.341;0.361;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-459.9 67.6)"><animateTransform attributeName="transform" type="translate" values="-459.9,67.6;-459.9,67.6;0,0;0,0" keyTimes="0;0.341;0.471;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g23" transform="translate(248.0 172.0) scale(3.0)" fill="#bc3fbc"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.441;0.481;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(248.0 172.0) scale(3.0)" fill="#09ce24"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.441;0.481;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.345;0.365;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(432.3 98.4)"><animateTransform attributeName="transform" type="translate" values="432.3,98.4;432.3,98.4;0,0;0,0" keyTimes="0;0.345;0.475;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g35" transform="translate(824.0 220.0) scale(3.0)" fill="#00cdcd"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.445;0.485;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(824.0 220.0) scale(3.0)" fill="#00cdcd"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.445;0.485;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.348;0.368;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(89.4 55.9)"><animateTransform attributeName="transform" type="translate" values="89.4,55.9;89.4,55.9;0,0;0,0" keyTimes="0;0.348;0.478;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g26" transform="translate(368.0 148.0) scale(3.0)" fill="#bc3fbc"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.448;0.488;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(368.0 148.0) scale(3.0)" fill="#14cf51"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.448;0.488;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.352;0.372;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(419.9 -154.2)"><animateTransform attributeName="transform" type="translate" values="419.9,-154.2;419.9,-154.2;0,0;0,0" keyTimes="0;0.352;0.482;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g25" transform="translate(680.0 100.0) scale(3.0)" fill="#00cdcd"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.452;0.492;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(680.0 100.0) scale(3.0)" fill="#11cfae"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.452;0.492;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.355;0.375;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(225.9 -177.1)"><animateTransform attributeName="transform" type="translate" values="225.9,-177.1;225.9,-177.1;0,0;0,0" keyTimes="0;0.355;0.485;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g29" transform="translate(440.0 148.0) scale(3.0)" fill="#00cd00"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.455;0.495;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(440.0 148.0) scale(3.0)" fill="#1bd06c"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.455;0.495;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.359;0.379;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-250.2 58.3)"><animateTransform attributeName="transform" type="translate" values="-250.2,58.3;-250.2,58.3;0,0;0,0" keyTimes="0;0.359;0.489;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g29" transform="translate(800.0 220.0) scale(3.0)" fill="#23d18b"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.459;0.499;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(800.0 220.0) scale(3.0)" fill="#03cdc8"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.459;0.499;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.362;0.382;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-274.8 139.2)"><animateTransform attributeName="transform" type="translate" values="-274.8,139.2;-274.8,139.2;0,0;0,0" keyTimes="0;0.362;0.492;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g30" transform="translate(584.0 100.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.462;0.502;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(584.0 100.0) scale(3.0)" fill="#1cd099"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.462;0.502;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.366;0.386;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-148.3 -40.7)"><animateTransform attributeName="transform" type="translate" values="-148.3,-40.7;-148.3,-40.7;0,0;0,0" keyTimes="0;0.366;0.496;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g32" transform="translate(536.0 196.0) scale(3.0)" fill="#23d18b"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.466;0.506;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(536.0 196.0) scale(3.0)" fill="#21d18e"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.466;0.506;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.369;0.389;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(298.3 161.2)"><animateTransform attributeName="transform" type="translate" values="298.3,161.2;298.3,161.2;0,0;0,0" keyTimes="0;0.369;0.499;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g28" transform="translate(392.0 76.0) scale(3.0)" fill="#bc3fbc"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.469;0.509;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(392.0 76.0) scale(3.0)" fill="#17d05a"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.469;0.509;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.373;0.393;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(277.9 79.7)"><animateTransform attributeName="transform" type="translate" values="277.9,79.7;277.9,79.7;0,0;0,0" keyTimes="0;0.373;0.503;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g28" transform="translate(608.0 76.0) scale(3.0)" fill="#e5e510"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.473;0.513;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(608.0 76.0) scale(3.0)" fill="#19d09e"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.473;0.513;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.376;0.396;.90;.96;1" dur="12s" repeatCount="indefinite"/>
+<g transform="translate(-223.9 102.6)"><animateTransform attributeName="transform" type="translate" values="-223.9,102.6;-223.9,102.6;0,0;0,0" keyTimes="0;0.376;0.506;1" calcMode="spline" keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="12s" repeatCount="indefinite"/>
+<use href="#g32" transform="translate(776.0 196.0) scale(3.0)" fill="#23d18b"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.476;0.516;1" dur="12s" repeatCount="indefinite"/></use>
+<use href="#g24" transform="translate(776.0 196.0) scale(3.0)" fill="#06cec3"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.476;0.516;1" dur="12s" repeatCount="indefinite"/></use>
+</g></g>
+</g>
+<g clip-path="url(#cl37)"><g fill="#e5e5e5"><use href="#g36" transform="translate(348.5 272) scale(3)"/><use href="#g37" transform="translate(366.5 272) scale(3)"/><use href="#g4" transform="translate(384.5 272) scale(3)"/><use href="#g19" transform="translate(402.5 272) scale(3)"/><use href="#g38" transform="translate(438.5 272) scale(3)"/><use href="#g4" transform="translate(456.5 272) scale(3)"/><use href="#g12" transform="translate(474.5 272) scale(3)"/><use href="#g11" transform="translate(492.5 272) scale(3)"/><use href="#g39" transform="translate(510.5 272) scale(3)"/><use href="#g12" transform="translate(546.5 272) scale(3)"/><use href="#g18" transform="translate(564.5 272) scale(3)"/><use href="#g20" transform="translate(582.5 272) scale(3)"/><use href="#g39" transform="translate(600.5 272) scale(3)"/><use href="#g9" transform="translate(618.5 272) scale(3)"/><use href="#g4" transform="translate(636.5 272) scale(3)"/></g></g>
+<g clip-path="url(#cl42)"><g fill="#00cdcd"><use href="#g5" transform="translate(285.0 306) scale(2)"/><use href="#g18" transform="translate(297.0 306) scale(2)"/><use href="#g19" transform="translate(309.0 306) scale(2)"/><use href="#g7" transform="translate(321.0 306) scale(2)"/><use href="#g39" transform="translate(333.0 306) scale(2)"/><use href="#g17" transform="translate(345.0 306) scale(2)"/><use href="#g12" transform="translate(369.0 306) scale(2)"/><use href="#g4" transform="translate(381.0 306) scale(2)"/><use href="#g6" transform="translate(393.0 306) scale(2)"/><use href="#g40" transform="translate(405.0 306) scale(2)"/><use href="#g18" transform="translate(417.0 306) scale(2)"/><use href="#g19" transform="translate(429.0 306) scale(2)"/><use href="#g20" transform="translate(441.0 306) scale(2)"/><use href="#g41" transform="translate(465.0 306) scale(2)"/><use href="#g4" transform="translate(489.0 306) scale(2)"/><use href="#g7" transform="translate(501.0 306) scale(2)"/><use href="#g5" transform="translate(525.0 306) scale(2)"/><use href="#g9" transform="translate(537.0 306) scale(2)"/><use href="#g5" transform="translate(549.0 306) scale(2)"/><use href="#g42" transform="translate(561.0 306) scale(2)"/><use href="#g18" transform="translate(573.0 306) scale(2)"/><use href="#g22" transform="translate(585.0 306) scale(2)"/><use href="#g5" transform="translate(597.0 306) scale(2)"/><use href="#g18" transform="translate(621.0 306) scale(2)"/><use href="#g19" transform="translate(633.0 306) scale(2)"/><use href="#g43" transform="translate(645.0 306) scale(2)"/><use href="#g7" transform="translate(657.0 306) scale(2)"/><use href="#g19" transform="translate(669.0 306) scale(2)"/><use href="#g18" transform="translate(681.0 306) scale(2)"/><use href="#g18" transform="translate(693.0 306) scale(2)"/><use href="#g17" transform="translate(705.0 306) scale(2)"/></g></g>
+<g fill="#cd3131" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.620;0.640;.93;.96;1" dur="12s" repeatCount="indefinite"/><use href="#g31" transform="translate(325.0 340) scale(2.5)"/></g>
+<g fill="#bc3fbc" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.632;0.652;.93;.96;1" dur="12s" repeatCount="indefinite"/><use href="#g35" transform="translate(355.0 340) scale(2.5)"/></g>
+<g fill="#00cd00" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.644;0.664;.93;.96;1" dur="12s" repeatCount="indefinite"/><use href="#g29" transform="translate(385.0 340) scale(2.5)"/></g>
+<g fill="#00cdcd" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.656;0.676;.93;.96;1" dur="12s" repeatCount="indefinite"/><use href="#g32" transform="translate(415.0 340) scale(2.5)"/></g>
+<g fill="#e5e510" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.668;0.688;.93;.96;1" dur="12s" repeatCount="indefinite"/><use href="#g44" transform="translate(445.0 340) scale(2.5)"/></g>
+<g fill="#bc3fbc" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.680;0.700;.93;.96;1" dur="12s" repeatCount="indefinite"/><use href="#g30" transform="translate(475.0 340) scale(2.5)"/></g>
+<g fill="#e5e510" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.692;0.712;.93;.96;1" dur="12s" repeatCount="indefinite"/><use href="#g23" transform="translate(505.0 340) scale(2.5)"/></g>
+<g fill="#00cd00" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.704;0.724;.93;.96;1" dur="12s" repeatCount="indefinite"/><use href="#g45" transform="translate(535.0 340) scale(2.5)"/></g>
+<g fill="#00cdcd" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.716;0.736;.93;.96;1" dur="12s" repeatCount="indefinite"/><use href="#g33" transform="translate(565.0 340) scale(2.5)"/></g>
+<g fill="#e5e5e5" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.728;0.748;.93;.96;1" dur="12s" repeatCount="indefinite"/><use href="#g28" transform="translate(595.0 340) scale(2.5)"/></g>
+<g fill="#00cd00" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.740;0.760;.93;.96;1" dur="12s" repeatCount="indefinite"/><use href="#g27" transform="translate(625.0 340) scale(2.5)"/></g>
+<g fill="#2d5a2d" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.752;0.772;.93;.96;1" dur="12s" repeatCount="indefinite"/><use href="#g25" transform="translate(655.0 340) scale(2.5)"/></g>
+<g clip-path="url(#cl49)"><g fill="#00cd00"><use href="#g36" transform="translate(225.0 378) scale(2)"/><use href="#g4" transform="translate(237.0 378) scale(2)"/><use href="#g46" transform="translate(249.0 378) scale(2)"/><use href="#g4" transform="translate(261.0 378) scale(2)"/><use href="#g38" transform="translate(297.0 378) scale(2)"/><use href="#g9" transform="translate(309.0 378) scale(2)"/><use href="#g42" transform="translate(321.0 378) scale(2)"/><use href="#g47" transform="translate(333.0 378) scale(2)"/><use href="#g39" transform="translate(345.0 378) scale(2)"/><use href="#g19" transform="translate(357.0 378) scale(2)"/><use href="#g17" transform="translate(393.0 378) scale(2)"/><use href="#g37" transform="translate(405.0 378) scale(2)"/><use href="#g5" transform="translate(417.0 378) scale(2)"/><use href="#g42" transform="translate(429.0 378) scale(2)"/><use href="#g43" transform="translate(465.0 378) scale(2)"/><use href="#g17" transform="translate(477.0 378) scale(2)"/><use href="#g38" transform="translate(489.0 378) scale(2)"/><use href="#g6" transform="translate(501.0 378) scale(2)"/><use href="#g38" transform="translate(537.0 378) scale(2)"/><use href="#g17" transform="translate(549.0 378) scale(2)"/><use href="#g39" transform="translate(561.0 378) scale(2)"/><use href="#g48" transform="translate(573.0 378) scale(2)"/><use href="#g22" transform="translate(585.0 378) scale(2)"/><use href="#g39" transform="translate(597.0 378) scale(2)"/><use href="#g48" transform="translate(609.0 378) scale(2)"/><use href="#g40" transform="translate(645.0 378) scale(2)"/><use href="#g49" transform="translate(657.0 378) scale(2)"/><use href="#g5" transform="translate(669.0 378) scale(2)"/><use href="#g50" transform="translate(705.0 378) scale(2)"/><use href="#g7" transform="translate(717.0 378) scale(2)"/><use href="#g5" transform="translate(729.0 378) scale(2)"/><use href="#g40" transform="translate(741.0 378) scale(2)"/><use href="#g7" transform="translate(753.0 378) scale(2)"/><use href="#g42" transform="translate(765.0 378) scale(2)"/></g></g>
+<g clip-path="url(#cl55)"><g fill="#e5e510"><use href="#g39" transform="translate(315.0 412) scale(2)"/><use href="#g51" transform="translate(327.0 412) scale(2)"/><use href="#g19" transform="translate(339.0 412) scale(2)"/><use href="#g42" transform="translate(363.0 412) scale(2)"/><use href="#g47" transform="translate(375.0 412) scale(2)"/><use href="#g18" transform="translate(387.0 412) scale(2)"/><use href="#g22" transform="translate(411.0 412) scale(2)"/><use href="#g18" transform="translate(423.0 412) scale(2)"/><use href="#g42" transform="translate(435.0 412) scale(2)"/><use href="#g4" transform="translate(447.0 412) scale(2)"/><use href="#g11" transform="translate(459.0 412) scale(2)"/><use href="#g8" transform="translate(471.0 412) scale(2)"/><use href="#g5" transform="translate(495.0 412) scale(2)"/><use href="#g47" transform="translate(507.0 412) scale(2)"/><use href="#g7" transform="translate(519.0 412) scale(2)"/><use href="#g38" transform="translate(531.0 412) scale(2)"/><use href="#g42" transform="translate(555.0 412) scale(2)"/><use href="#g47" transform="translate(567.0 412) scale(2)"/><use href="#g18" transform="translate(579.0 412) scale(2)"/><use href="#g5" transform="translate(603.0 412) scale(2)"/><use href="#g9" transform="translate(615.0 412) scale(2)"/><use href="#g5" transform="translate(627.0 412) scale(2)"/><use href="#g42" transform="translate(639.0 412) scale(2)"/><use href="#g18" transform="translate(651.0 412) scale(2)"/><use href="#g22" transform="translate(663.0 412) scale(2)"/><use href="#g8" transform="translate(675.0 412) scale(2)"/></g></g>
+<g fill="#2d5a2d" opacity=".55">
+<use href="#g52" transform="translate(320 444) scale(1.125)"/>
+<use href="#g52" transform="translate(329 444) scale(1.125)"/>
+<use href="#g52" transform="translate(338 444) scale(1.125)"/>
+<use href="#g52" transform="translate(347 444) scale(1.125)"/>
+<use href="#g52" transform="translate(356 444) scale(1.125)"/>
+<use href="#g52" transform="translate(365 444) scale(1.125)"/>
+<use href="#g52" transform="translate(374 444) scale(1.125)"/>
+<use href="#g52" transform="translate(383 444) scale(1.125)"/>
+<use href="#g52" transform="translate(392 444) scale(1.125)"/>
+<use href="#g52" transform="translate(401 444) scale(1.125)"/>
+<use href="#g52" transform="translate(410 444) scale(1.125)"/>
+<use href="#g52" transform="translate(419 444) scale(1.125)"/>
+<use href="#g52" transform="translate(428 444) scale(1.125)"/>
+<use href="#g52" transform="translate(437 444) scale(1.125)"/>
+<use href="#g52" transform="translate(446 444) scale(1.125)"/>
+<use href="#g52" transform="translate(455 444) scale(1.125)"/>
+<use href="#g52" transform="translate(464 444) scale(1.125)"/>
+<use href="#g52" transform="translate(473 444) scale(1.125)"/>
+<use href="#g52" transform="translate(482 444) scale(1.125)"/>
+<use href="#g52" transform="translate(491 444) scale(1.125)"/>
+<use href="#g52" transform="translate(500 444) scale(1.125)"/>
+<use href="#g52" transform="translate(509 444) scale(1.125)"/>
+<use href="#g52" transform="translate(518 444) scale(1.125)"/>
+<use href="#g52" transform="translate(527 444) scale(1.125)"/>
+<use href="#g52" transform="translate(536 444) scale(1.125)"/>
+<use href="#g52" transform="translate(545 444) scale(1.125)"/>
+<use href="#g52" transform="translate(554 444) scale(1.125)"/>
+<use href="#g52" transform="translate(563 444) scale(1.125)"/>
+<use href="#g52" transform="translate(572 444) scale(1.125)"/>
+<use href="#g52" transform="translate(581 444) scale(1.125)"/>
+<use href="#g52" transform="translate(590 444) scale(1.125)"/>
+<use href="#g52" transform="translate(599 444) scale(1.125)"/>
+<use href="#g52" transform="translate(608 444) scale(1.125)"/>
+<use href="#g52" transform="translate(617 444) scale(1.125)"/>
+<use href="#g52" transform="translate(626 444) scale(1.125)"/>
+<use href="#g52" transform="translate(635 444) scale(1.125)"/>
+<use href="#g52" transform="translate(644 444) scale(1.125)"/>
+<use href="#g52" transform="translate(653 444) scale(1.125)"/>
+<use href="#g52" transform="translate(662 444) scale(1.125)"/>
+<use href="#g52" transform="translate(671 444) scale(1.125)"/>
+</g>
+<g><animateTransform attributeName="transform" type="translate" values="0,0;0,4" dur="1.1s" repeatCount="indefinite"/><rect x="0" y="-4" width="1000" height="488" fill="url(#scan)"/></g>
+<rect width="1000" height="480" fill="url(#vig)"/>
+<rect width="1000" height="480" fill="#00cd00" opacity="0"><animate attributeName="opacity" values="0;.05;0;.02;0;0;.04;0" keyTimes="0;.02;.04;.30;.32;.70;.72;1" dur="12s" repeatCount="indefinite"/></rect>
+</g></svg>
