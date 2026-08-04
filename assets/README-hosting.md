@@ -30,6 +30,31 @@ El nombre `ASCCI` son las letras 5×7 escaladas ×24: cada píxel de la letra es
 carácter de la tabla ASCII. Entran dispersos como iconos, vuelan a su sitio y se
 convierten en bloque sólido `█`.
 
+### El render corre una sola vez
+
+La secuencia dura **6 s** y **no se repite**: cada animación usa `fill="freeze"` sin
+`repeatCount`, así que al terminar cada elemento se queda con su último valor. Vuelve a
+correr solo cuando el navegador carga la imagen de nuevo — es decir, al recargar o al
+volver a entrar al perfil.
+
+Lo único que sigue vivo después son cuatro animaciones en bucle, todas ambientales:
+
+| Bucle | Qué hace |
+|---|---|
+| `#bloom` | Copia estática y desenfocada del nombre, en `mix-blend-mode: screen`, respirando cada 3.6 s. Entra al 86 % de la secuencia con `begin="6s"`. |
+| scanlines | Deriva vertical de 1.1 s |
+| halo de fósforo | Latido de 5 s detrás del nombre |
+| parpadeo CRT | Destello muy tenue cada 7 s |
+| cursor | Parpadeo por CSS (`@keyframes`), 1.06 s |
+
+Para cambiar la velocidad: `DUR` en `gen.py`. Todas las marcas de tiempo son fracciones
+de esa duración, así que se reescalan solas.
+
+> ⚠️ Si añades una animación con `begin=`, recuerda que `fill="freeze"` y `begin` se
+> pisan entre sí cuando dos `<animate>` tocan el mismo atributo: gana el que arrancó
+> después. El bloom se apoya justo en eso — la de entrada congela en `.55` y la de
+> respiración toma el control a los 6 s.
+
 Para cambiar el texto: edita `NAME`, `PROMPT` y las llamadas a `line()` en `gen.py`.
 Si usas un carácter que no está en `F5x7`, añádelo al bitmap — el generador lo ignora
 en silencio si falta.
@@ -226,8 +251,9 @@ Cache-Control: max-age=60
   ruta relativa del repo es estrictamente mejor.
 - **Sirve el banner desde `asccilabs.com`, no desde `radar.`** — así no acoplas tu perfil
   al uptime de la app.
-- El banner pesa ~81 KB (346 `<use>` + 53 glifos en `<defs>`). Comprimido con gzip son
-  **7.5 KB** (todo son `<use>` repetidos, comprime muy bien) y camo lo cachea: el
+- El banner pesa ~83 KB (420 `<use>` + 53 glifos en `<defs>`). Comprimido con gzip son
+  **8.5 KB** (todo son `<use>` repetidos, comprime muy bien) y camo lo cachea: el
   tráfico es despreciable.
-- Si alguna vez necesitas adelgazarlo, lo que más pesa son las ~74 celdas animadas del
-  nombre. Bajar `NAME` a menos letras o quitar la fase de dispersión lo reduce a la mitad.
+- Si alguna vez necesitas adelgazarlo, lo que más pesa son las 74 celdas animadas del
+  nombre más sus 74 copias de la capa de bloom. Bajar `NAME` a menos letras o quitar la
+  fase de dispersión lo reduce a la mitad.

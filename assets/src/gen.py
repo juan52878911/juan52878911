@@ -17,7 +17,12 @@ WHITE = '#e5e5e5'
 DIM   = '#2d5a2d'
 GREY  = '#54665a'
 
-DUR = '12s'
+# El render corre UNA vez y se congela (fill="freeze"). Solo vuelve a correr si
+# se recarga la pagina. Lo unico que sigue en bucle es el bloom y el ambiente CRT.
+DUR = '6s'
+ONCE = f'dur="{DUR}" fill="freeze"'
+LOOP = 'repeatCount="indefinite"'
+
 defs, body = [], []
 _seen = {}
 
@@ -132,12 +137,12 @@ body.append(text('$ ./RENDER --NAME', 40 + 12*12, py, 2, GREY))
 body.append('</g>')
 defs.append(
     f'<clipPath id="clipPrompt"><rect x="40" y="{py-2}" width="0" height="18">'
-    f'<animate attributeName="width" values="0;{twidth(PROMPT,2)};{twidth(PROMPT,2)};0;0"'
-    f' keyTimes="0;.10;.93;.97;1" dur="{DUR}" repeatCount="indefinite"/></rect></clipPath>')
-# cursor: bloque solido que sigue al tipeo
+    f'<animate attributeName="width" values="0;{twidth(PROMPT,2)};{twidth(PROMPT,2)}"'
+    f' keyTimes="0;.08;1" {ONCE}/></rect></clipPath>')
+# cursor: bloque solido que sigue al tipeo y se queda parpadeando al final
 body.append(f'<g fill="{BGRN}"><rect x="0" y="{py}" width="10" height="14" class="blink">'
-            f'<animate attributeName="x" values="40;{40+twidth(PROMPT,2)+4};{40+twidth(PROMPT,2)+4};40;40"'
-            f' keyTimes="0;.10;.93;.97;1" dur="{DUR}" repeatCount="indefinite"/></rect></g>')
+            f'<animate attributeName="x" values="40;{40+twidth(PROMPT,2)+4};{40+twidth(PROMPT,2)+4}"'
+            f' keyTimes="0;.08;1" {ONCE}/></rect></g>')
 
 
 # ============================== NOMBRE EN CODIGO ASCII (el bloque principal)
@@ -166,23 +171,23 @@ for i, (cx, cy) in enumerate(cells):
     hy = AY + cy * CELL
     dx = random.uniform(-460, 460)
     dy = random.uniform(-190, 210)
-    a = 0.12 + (i / len(cells)) * 0.26        # aparece (disperso)
-    b = a + 0.13                              # llega a su sitio
+    a = 0.10 + (i / len(cells)) * 0.22        # aparece (disperso)
+    b = a + 0.11                              # llega a su sitio
     nz = random.choice(NOISE)
     body.append(f'<g opacity="0">')
     body.append(
-        f'<animate attributeName="opacity" values="0;0;1;1;0;0"'
-        f' keyTimes="0;{a:.3f};{a+0.02:.3f};.90;.96;1" dur="{DUR}" repeatCount="indefinite"/>')
+        f'<animate attributeName="opacity" values="0;0;1;1"'
+        f' keyTimes="0;{a:.3f};{a+0.02:.3f};1" {ONCE}/>')
     body.append(
         f'<g transform="translate({dx:.1f} {dy:.1f})">'
         f'<animateTransform attributeName="transform" type="translate"'
         f' values="{dx:.1f},{dy:.1f};{dx:.1f},{dy:.1f};0,0;0,0"'
         f' keyTimes="0;{a:.3f};{b:.3f};1" calcMode="spline"'
-        f' keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" dur="{DUR}" repeatCount="indefinite"/>')
+        f' keySplines="0 0 1 1;.16 .9 .3 1;0 0 1 1" {ONCE}/>')
     fade = (f'<animate attributeName="opacity" values="1;1;0;0"'
-            f' keyTimes="0;{b-0.03:.3f};{b+0.01:.3f};1" dur="{DUR}" repeatCount="indefinite"/>')
+            f' keyTimes="0;{b-0.03:.3f};{b+0.01:.3f};1" {ONCE}/>')
     rise = (f'<animate attributeName="opacity" values="0;0;1;1"'
-            f' keyTimes="0;{b-0.03:.3f};{b+0.01:.3f};1" dur="{DUR}" repeatCount="indefinite"/>')
+            f' keyTimes="0;{b-0.03:.3f};{b+0.01:.3f};1" {ONCE}/>')
     # icono de la tabla, color ANSI al azar -> se disuelve
     body.append(use_anim(nz, G8[nz], hx, hy, PA, fade,
                          f' fill="{random.choice(HUES)}"'))
@@ -192,23 +197,37 @@ for i, (cx, cy) in enumerate(cells):
     body.append('</g></g>')
 body.append('</g>')
 
+# --- capa de bloom -------------------------------------------------------
+# Copia estatica del nombre ya ensamblado, desenfocada y en modo aditivo.
+# Aparece cuando el render termina y se queda respirando en bucle: es lo unico
+# que sigue vivo una vez congelada la animacion.
+BL_IN = 0.86
+body.append(f'<g filter="url(#bloom)" opacity="0" style="mix-blend-mode:screen">')
+body.append(f'<animate attributeName="opacity" values="0;0;.55"'
+            f' keyTimes="0;{BL_IN};1" {ONCE}/>')
+body.append(f'<animate attributeName="opacity" values=".55;.95;.55" dur="3.6s"'
+            f' begin="{DUR}" {LOOP}/>')
+for (cx, cy) in cells:
+    body.append(use('full', G8['full'], AX + cx * CELL, AY + cy * CELL, PA,
+                    f' fill="{ramp(cx / (cols - 1))}"'))
+body.append('</g>')
+
 
 # ======================================================= bloque inferior
-def line(txt, y, s, fill, t0, t1=.93):
-    """Linea que se revela con un clip animado (efecto de tipeo)."""
+def line(txt, y, s, fill, t0):
+    """Linea que se revela con un clip animado (efecto de tipeo) y se queda."""
     x = (W - twidth(txt, s)) / 2
     cid = 'cl%d' % len(defs)
     defs.append(
         f'<clipPath id="{cid}"><rect x="{x-2}" y="{y-2}" width="0" height="{7*s+4}">'
-        f'<animate attributeName="width" values="0;0;{twidth(txt,s)+4};{twidth(txt,s)+4};0;0"'
-        f' keyTimes="0;{t0:.2f};{t0+0.06:.2f};{t1:.2f};{t1+0.04:.2f};1"'
-        f' dur="{DUR}" repeatCount="indefinite"/></rect></clipPath>')
+        f'<animate attributeName="width" values="0;0;{twidth(txt,s)+4};{twidth(txt,s)+4}"'
+        f' keyTimes="0;{t0:.2f};{t0+0.05:.2f};1" {ONCE}/></rect></clipPath>')
     body.append(f'<g clip-path="url(#{cid})">{text(txt, x, y, s, fill)}</g>')
     return x
 
 
-line('JUAN PABLO BEDOYA', 272, 3, WHITE, .50)
-line('SENIOR BACKEND & AI SYSTEMS ENGINEER', 306, 2, CYAN, .56)
+line('JUAN PABLO BEDOYA', 272, 3, WHITE, .46)
+line('SENIOR BACKEND & AI SYSTEMS ENGINEER', 306, 2, CYAN, .53)
 
 # fila de iconos de la tabla ASCII
 ICONS = [('heart', RED), ('diamond', MAG), ('club', GREEN), ('spade', CYAN),
@@ -218,15 +237,15 @@ IS = 2.5
 IW = 8 * IS + 10
 ix0 = (W - (len(ICONS) * IW - 10)) / 2
 for k, (name, col) in enumerate(ICONS):
-    t = .62 + k * 0.012
+    t = .60 + k * 0.008
     body.append(
         f'<g fill="{col}" opacity="0">'
-        f'<animate attributeName="opacity" values="0;0;1;1;0;0"'
-        f' keyTimes="0;{t:.3f};{t+0.02:.3f};.93;.96;1" dur="{DUR}" repeatCount="indefinite"/>'
+        f'<animate attributeName="opacity" values="0;0;1;1"'
+        f' keyTimes="0;{t:.3f};{t+0.02:.3f};1" {ONCE}/>'
         + use(name, G8[name], ix0 + k * IW, 340, IS) + '</g>')
 
-line('JAVA  PYTHON  RUST  GRPC  PROXMOX  K3S  QISKIT', 378, 2, GREEN, .74)
-line('OWN THE METAL. SHIP THE SYSTEM.', 412, 2, AMBER, .80)
+line('JAVA  PYTHON  RUST  GRPC  PROXMOX  K3S  QISKIT', 378, 2, GREEN, .71)
+line('OWN THE METAL. SHIP THE SYSTEM.', 412, 2, AMBER, .78)
 
 # barra de estado inferior, hecha con medio-bloque
 body.append(f'<g fill="{DIM}" opacity=".55">')
@@ -253,6 +272,11 @@ extra_defs = f'''
   <stop offset="55%" stop-color="#000" stop-opacity="0"/>
   <stop offset="100%" stop-color="#000" stop-opacity=".55"/>
 </radialGradient>
+<filter id="bloom" x="-25%" y="-60%" width="150%" height="220%">
+  <feGaussianBlur stdDeviation="7" result="b1"/>
+  <feGaussianBlur in="SourceGraphic" stdDeviation="18" result="b2"/>
+  <feMerge><feMergeNode in="b2"/><feMergeNode in="b1"/><feMergeNode in="b1"/></feMerge>
+</filter>
 <clipPath id="scr"><rect width="{W}" height="{H}" rx="10"/></clipPath>
 <style>
   @keyframes blink {{ 0%,49% {{opacity:1}} 50%,100% {{opacity:0}} }}
@@ -276,8 +300,8 @@ svg.append(f'<g><animateTransform attributeName="transform" type="translate"'
            f'<rect x="0" y="-4" width="{W}" height="{H+8}" fill="url(#scan)"/></g>')
 svg.append(f'<rect width="{W}" height="{H}" fill="url(#vig)"/>')
 svg.append(f'<rect width="{W}" height="{H}" fill="{GREEN}" opacity="0">'
-           f'<animate attributeName="opacity" values="0;.05;0;.02;0;0;.04;0"'
-           f' keyTimes="0;.02;.04;.30;.32;.70;.72;1" dur="{DUR}" repeatCount="indefinite"/></rect>')
+           f'<animate attributeName="opacity" values="0;.035;0;0;.02;0;0"'
+           f' keyTimes="0;.03;.06;.55;.58;.61;1" dur="7s" {LOOP}/></rect>')
 svg.append('</g></svg>')
 
 out = '\n'.join(svg)
